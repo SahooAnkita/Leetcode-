@@ -18,7 +18,6 @@ class Solution:
         result = []
 
         def backtrack(index, current):
-            # We have selected one letter for every digit
             if index == len(digits):
                 result.append(current)
                 return
